@@ -1,6 +1,28 @@
 {
   "posts": [
     {
+      "slug": "how-to-write-a-contractor-estimate",
+      "url": "https://crm.nexusaigta.ca/blog/how-to-write-a-contractor-estimate.html",
+      "title": "How to write a contractor estimate customers say yes to",
+      "description": "How to write a contractor estimate: plain scope, exclusions, options with totals, HST on its own line, staged payments, warranty, validity and Ontario rules.",
+      "excerpt": "The price is half the estimate. The other half is the document: scope in work order, exclusions, options with their own totals, HST on its own line, staged payments, a warranty, a validity date and a clear way to accept.",
+      "category": "Estimating & quoting",
+      "tags": [
+        "estimates",
+        "quoting",
+        "hst",
+        "ontario",
+        "renovation contracts"
+      ],
+      "date": "2026-12-01",
+      "updated": null,
+      "image": "aic-unsigned-quote",
+      "image_url": "https://crm.nexusaigta.ca/img/blog/aic-unsigned-quote.jpg",
+      "read_minutes": 8,
+      "word_count": 1702,
+      "primary_keyword": "how to write a contractor estimate"
+    },
+    {
       "slug": "landscape-ontario-congress-2027-guide",
       "url": "https://crm.nexusaigta.ca/blog/landscape-ontario-congress-2027-guide.html",
       "title": "Landscape Ontario Congress 2027: a crew owner's game plan",
